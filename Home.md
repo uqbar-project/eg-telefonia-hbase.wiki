@@ -21,3 +21,5 @@ Los casos de uso son:
 
 * conocer las llamadas de un abonado en un rango de fechas
 * saber si un abonado llamó a otro en un rango de tiempo
+
+![llamadas telefonicas](https://cloud.githubusercontent.com/assets/4549002/19025962/45b341e0-88f6-11e6-91ce-afe2957df73d.png)
